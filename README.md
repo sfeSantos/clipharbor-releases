@@ -12,6 +12,19 @@ live here.
 
 ---
 
+## What is new in 0.2.0
+
+- **The history is grouped by day.** Today and each of the last seven days get
+  their own heading, and everything older is collected into a single **Older**
+  group that starts closed. Click a heading to fold that day away. Pro only —
+  the free tier keeps five entries, which is a list, not something to organise.
+- **Tighter rows.** The content-kind badge is gone and the text is smaller, so
+  noticeably more of the history fits on screen before you have to scroll.
+- **Row buttons that say what they do.** Hovering the `+` or the `×` on an entry
+  now shows a label — *Save as snippet* and *Delete from history*.
+
+---
+
 ## Installing
 
 There is no installer. clipHarbor is a single executable.
@@ -80,6 +93,40 @@ Pasting closes the window, restores focus to the application that was active
 before it opened, and pastes there. If you turn **Auto paste** off in the
 settings, the entry is only placed on the clipboard and you paste it yourself.
 
+Each entry also has two buttons that appear where the pointer is: **+** saves it
+as a snippet, **×** deletes it. Hover either one and a label tells you which is
+which.
+
+Entries are grouped under a heading per day, with pinned entries first and
+everything older than a week under **Older**. Click a heading to fold the group;
+`↑` and `↓` skip closed groups rather than walking into them.
+
+### What a snippet is
+
+The history is whatever you happened to copy. A **snippet** is something you
+decided to keep, because you need it again and again: your address, an e-mail
+signature, a bank account number, a support reply you send every week, a command
+you can never remember.
+
+The difference matters because the history forgets. It holds the most recent 500
+entries and quietly drops the oldest as you keep copying, and **Clear history**
+empties it. Snippets survive both. They stay until you delete them yourself, and
+each one has a name, so you find it by what it is rather than by recognising a
+line of text you copied last Tuesday.
+
+There are two ways to make one:
+
+- **From something you already copied** — in the history, click the **+** on the
+  entry, or select it and press `Ctrl`+`S`.
+- **From scratch** — open the snippets window and press `Ctrl`+`N`.
+
+Then open the snippets with `Ctrl`+`Shift`+`B` at any time, type to search by
+name or content, and press `Enter` to paste. Folders keep them sorted once you
+have more than a handful — one for work replies, one for addresses, and so on.
+
+Snippets are a Pro feature. If a licence is removed the existing ones stay
+readable and pasteable; they simply cannot be edited or added to.
+
 ### In the snippets
 
 | Action | Key |
@@ -141,6 +188,7 @@ keeps working forever.
 | Pinned entries | 3 | Unlimited |
 | Search, paste, plain-text paste, copy-only | Yes | Yes |
 | Snippets | No | Unlimited, with nested folders |
+| History grouped and collapsible by day | No | Yes |
 | Global hotkeys | Fixed defaults | Rebindable |
 | `Alt`+`1`–`9` to paste one of the first nine entries | No | Yes |
 | Age-based retention | No | Yes |
