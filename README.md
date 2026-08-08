@@ -35,7 +35,7 @@ To run it: click **More info** → **Run anyway**.
 
 ### Verifying your download
 
-Because there is no signature, every release ships a `.sha256` file. To confirm
+Because there is no signature yet, every release ships a `.sha256` file. To confirm
 the file you downloaded is exactly what was published:
 
 ```powershell
