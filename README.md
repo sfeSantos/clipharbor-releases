@@ -1,188 +1,187 @@
 # clipHarbor
 
-Gerenciador de área de transferência para **Windows 11 x64**. Guarda um
-histórico pesquisável de tudo que você copia, cola qualquer entrada anterior de
-volta no aplicativo em que você estava, e armazena trechos reutilizáveis — tudo
-na sua máquina, sem conta, sem servidor e sem sincronização.
+A clipboard manager for **Windows 11 x64**. It keeps a searchable history of
+everything you copy, pastes any earlier entry back into the application you were
+just using, and stores reusable snippets — all on your machine, with no account,
+no backend and no synchronisation.
 
-Este repositório contém **apenas os binários publicados**. O código-fonte não
-fica aqui.
+This repository holds **the published binaries only**. The source code does not
+live here.
 
-**[→ Baixar a versão mais recente](../../releases/latest)**
+**[→ Download the latest version](../../releases/latest)**
 
 ---
 
-## Instalação
+## Installing
 
-Não há instalador. clipHarbor é um executável único.
+There is no installer. clipHarbor is a single executable.
 
-1. Baixe o `.zip` da [última release](../../releases/latest).
-2. Extraia em qualquer pasta — por exemplo `C:\Programas\clipHarbor`.
-3. Execute `clipharbor.exe`.
+1. Download the `.zip` from the [latest release](../../releases/latest).
+2. Extract it anywhere — `C:\Programs\clipHarbor`, for example.
+3. Run `clipharbor.exe`.
 
-Não é necessário instalar o Visual C++ Redistributable nem nenhuma outra
-dependência: o executável é autocontido.
+No Visual C++ Redistributable and no other dependency is needed: the executable
+is self-contained.
 
-Na primeira execução o clipHarbor cria seu diretório de dados, registra os
-atalhos globais e adiciona um ícone na bandeja do sistema.
+On first launch clipHarbor creates its data directory, registers the global
+hotkeys and adds a tray icon.
 
-### O aviso do Windows
+### The Windows warning
 
-O executável **não é assinado digitalmente**. Ao abrir pela primeira vez, o
-Windows mostra "O Windows protegeu o seu computador" e identifica o editor como
-desconhecido.
+The executable is **not digitally signed**. The first time you open it, Windows
+shows "Windows protected your PC" and reports the publisher as unknown.
 
-Para executar: clique em **Mais informações** → **Executar assim mesmo**.
+To run it: click **More info** → **Run anyway**.
 
-### Conferindo o download
+### Verifying your download
 
-Como não há assinatura, cada release traz um arquivo `.sha256`. Para verificar
-que o arquivo baixado é exatamente o que foi publicado:
+Because there is no signature, every release ships a `.sha256` file. To confirm
+the file you downloaded is exactly what was published:
 
 ```powershell
 Get-FileHash .\clipharbor-*-windows-x64.zip -Algorithm SHA256
 ```
 
-Compare o resultado com o conteúdo do `.sha256`. Se não bater, não execute.
+Compare the result with the contents of the `.sha256` file. If they differ, do
+not run it.
 
 ---
 
-## Como usar
+## Using it
 
-### Abrindo
+### Opening
 
-| Ação | Atalho |
+| Action | Shortcut |
 |---|---|
-| Abrir o histórico | `Ctrl`+`Shift`+`V` |
-| Abrir os trechos | `Ctrl`+`Shift`+`B` |
+| Open the history | `Ctrl`+`Shift`+`V` |
+| Open the snippets | `Ctrl`+`Shift`+`B` |
 
-Ambos também estão no menu da bandeja. Com licença Pro, os dois podem ser
-reconfigurados.
+Both are also in the tray menu. With a Pro licence, both can be rebound.
 
-### No histórico
+### In the history
 
-A caixa de busca já vem com o foco: comece a digitar para filtrar.
+The search box has focus as soon as the window opens — just start typing to
+filter.
 
-| Ação | Tecla |
+| Action | Key |
 |---|---|
-| Navegar pelos resultados | `↑` / `↓` |
-| Colar a entrada com todos os formatos | `Enter` |
-| Copiar sem colar | `Ctrl`+`Enter` |
-| Colar como texto simples | `Shift`+`Enter` |
-| Fixar / desafixar | `Ctrl`+`P` |
-| Salvar como trecho | `Ctrl`+`S` |
-| Excluir a entrada | `Delete` |
-| Colar uma das nove primeiras entradas (Pro) | `Alt`+`1` … `Alt`+`9` |
-| Abrir os trechos | `Ctrl`+`B` |
-| Fechar | `Esc` |
+| Move through the results | `↑` / `↓` |
+| Paste the entry with all its formats | `Enter` |
+| Copy without pasting | `Ctrl`+`Enter` |
+| Paste as plain text | `Shift`+`Enter` |
+| Pin / unpin | `Ctrl`+`P` |
+| Save as a snippet | `Ctrl`+`S` |
+| Delete the entry | `Delete` |
+| Paste one of the first nine entries (Pro) | `Alt`+`1` … `Alt`+`9` |
+| Open the snippets | `Ctrl`+`B` |
+| Close | `Esc` |
 
-Ao colar, a janela fecha, o foco volta para o aplicativo que estava ativo antes
-e o texto é colado lá. Se você desligar **Colar automaticamente** nas
-configurações, a entrada apenas vai para a área de transferência e você cola
-manualmente.
+Pasting closes the window, restores focus to the application that was active
+before it opened, and pastes there. If you turn **Auto paste** off in the
+settings, the entry is only placed on the clipboard and you paste it yourself.
 
-### Nos trechos
+### In the snippets
 
-| Ação | Tecla |
+| Action | Key |
 |---|---|
-| Novo trecho | `Ctrl`+`N` |
-| Salvar o trecho em edição | `Ctrl`+`S` |
-| Colar o trecho selecionado | `Enter` |
-| Copiar sem colar | `Ctrl`+`Enter` |
-| Navegar pela lista | `↑` / `↓` |
-| Navegar entre pastas | `Alt`+`←` / `Alt`+`→` |
-| Reordenar o trecho | `Alt`+`↑` / `Alt`+`↓` |
-| Excluir (pressione duas vezes para confirmar) | `Delete` |
-| Fechar | `Esc` |
+| New snippet | `Ctrl`+`N` |
+| Save the snippet being edited | `Ctrl`+`S` |
+| Paste the selected snippet | `Enter` |
+| Copy without pasting | `Ctrl`+`Enter` |
+| Move through the list | `↑` / `↓` |
+| Move between folders | `Alt`+`←` / `Alt`+`→` |
+| Reorder the snippet | `Alt`+`↑` / `Alt`+`↓` |
+| Delete (press twice to confirm) | `Delete` |
+| Close | `Esc` |
 
-### Na bandeja
+### From the tray
 
-Abrir histórico, abrir trechos, pausar ou retomar a captura, limpar o
-histórico, configurações, sobre e sair.
+Open history, open snippets, pause or resume capture, clear the history,
+settings, about and exit.
 
-**Pausar a captura** é o jeito rápido de manter algo sensível fora do
-histórico sem mexer em configuração nenhuma.
+**Pausing capture** is the quick way to keep something sensitive out of the
+history without changing any setting.
 
 ---
 
-## Configurações
+## Settings
 
-| Configuração | Padrão | Observação |
+| Setting | Default | Notes |
 |---|---|---|
-| Atalho do histórico | `Ctrl`+`Shift`+`V` | Só no Pro |
-| Atalho dos trechos | `Ctrl`+`Shift`+`B` | Só no Pro; precisa ser diferente do outro |
-| Máximo de itens | 500 | 10–100.000; no gratuito o limite é 5 |
-| Tamanho máximo por item | 10 MB | 1 KB–100 MB; imagens têm limite adicional de 5 MB |
-| Excluir itens após N dias | Desligado | 1–3.650 dias; só no Pro |
-| Iniciar com o Windows | Desligado | |
-| Colar automaticamente | Ligado | Desligado = só copia, não cola |
-| Manter fixados ao limpar | Ligado | |
-| Limpar histórico ao sair | Desligado | |
-| Pausar captura | Desligado | Também na bandeja |
-| Aplicativos ignorados | Vazio | Um executável por linha, ex. `KeePassXC.exe` |
-| Tema | Seguir o sistema | Claro / escuro / sistema |
-| Idioma | Inglês | Oito idiomas, ou seguir o sistema; só no Pro |
+| History hotkey | `Ctrl`+`Shift`+`V` | Pro only |
+| Snippets hotkey | `Ctrl`+`Shift`+`B` | Pro only; must differ from the history hotkey |
+| Maximum items | 500 | 10–100,000; the free tier is capped at 5 |
+| Maximum item size | 10 MB | 1 KB–100 MB; images are additionally capped at 5 MB |
+| Delete items after N days | Off | 1–3,650 days; Pro only |
+| Start with Windows | Off | |
+| Auto paste | On | Off means "copy to clipboard, don't paste" |
+| Keep pinned entries when clearing | On | |
+| Clear history on exit | Off | |
+| Pause capture | Off | Also togglable from the tray |
+| Ignored applications | Empty | One executable name per line, e.g. `KeePassXC.exe` |
+| Theme | Follow the system | Light / dark / system |
+| Language | English | Any of the eight shipped languages, or follow the system; Pro only |
 
-A **lista de ignorados** é o que impede que algo copiado de um gerenciador de
-senhas chegue ao histórico. Vale configurar antes de usar para valer.
+The **ignore list** is what keeps anything copied from a password manager out of
+the history. It is worth setting up before you start using clipHarbor in
+earnest.
 
 ---
 
-## Gratuito e Pro
+## Free vs Pro
 
-clipHarbor é vendido como **licença perpétua**: um pagamento, sem validade,
-verificada offline. A versão gratuita é um histórico completo e funciona para
-sempre — não é um período de teste.
+clipHarbor is sold as a **perpetual licence**: one payment, no expiry, verified
+offline. The free tier is a complete clipboard history, not a countdown — it
+keeps working forever.
 
-| | Gratuito | Pro |
+| | Free | Pro |
 |---|---|---|
-| Entradas no histórico | 5 | Ilimitado (500 por padrão, ajustável de 10 a 100.000) |
-| Formatos capturados | Texto e links | Texto, links, HTML, RTF, imagens, listas de arquivos |
-| Entradas fixadas | 3 | Ilimitado |
-| Buscar, colar, colar sem formatação, só copiar | Sim | Sim |
-| Trechos | Não | Ilimitados, com pastas aninhadas |
-| Atalhos globais | Fixos | Reconfiguráveis |
-| `Alt`+`1`–`9` | Não | Sim |
-| Excluir por idade | Não | Sim |
-| Idioma da interface | Inglês | Selecionável, ou seguir o sistema |
-| Bandeja, temas, pausar, ignorados, limpar ao sair, iniciar com Windows | Sim | Sim |
+| History entries kept | 5 | Unlimited (500 by default, configurable 10–100,000) |
+| Formats captured | Text and links | Text, links, HTML, RTF, images, file lists |
+| Pinned entries | 3 | Unlimited |
+| Search, paste, plain-text paste, copy-only | Yes | Yes |
+| Snippets | No | Unlimited, with nested folders |
+| Global hotkeys | Fixed defaults | Rebindable |
+| `Alt`+`1`–`9` to paste one of the first nine entries | No | Yes |
+| Age-based retention | No | Yes |
+| Interface language | English | Selectable, or follow the system |
+| Tray, themes, pause capture, ignore list, clear on exit, start with Windows | Yes | Yes |
 
-Para ativar, cole o token da licença no campo da janela de configurações e
-confirme. Nenhuma conexão de rede é feita.
+To activate, paste the licence token into the field in the Settings window and
+confirm. No network call is made.
 
-Duas regras protegem quem já pagou: um recurso já publicado nunca passa para um
-nível pago superior depois, e o nível de uma licença nunca é rebaixado. Licença
-ausente, corrompida ou ilegível cai para o gratuito em vez de travar o
-aplicativo, e rebaixar nunca apaga dados — os trechos existentes continuam
-legíveis e coláveis, apenas não podem ser editados ou criados sem licença.
+Two rules protect anyone who has already paid: a published feature never moves
+to a higher paid level afterwards, and a licence's level is never lowered. A
+missing, corrupt or unreadable licence degrades to free rather than locking you
+out, and downgrading never deletes data — existing snippets stay readable and
+pasteable, they just cannot be edited or added to until a licence is present.
 
 ---
 
-## Onde ficam os seus dados
+## Where your data lives
 
-Tudo em `%LOCALAPPDATA%\clipHarbor`:
+Everything sits under `%LOCALAPPDATA%\clipHarbor`:
 
-- o banco SQLite do histórico;
-- os conteúdos grandes, gravados como blobs;
+- the SQLite history database;
+- large payloads written as blobs;
 - `settings.json`;
-- `license.txt`, quando há licença ativada.
+- `license.txt`, when a licence has been activated.
 
-Os conteúdos copiados são protegidos com **DPAPI**, o que os amarra à sua conta
-de usuário do Windows — outra conta na mesma máquina não consegue lê-los.
+Clipboard payloads are protected with **DPAPI**, which ties them to your Windows
+user account — another account on the same machine cannot read them.
 
-## Privacidade
+## Privacy
 
-Nenhum conteúdo da área de transferência sai do computador. Não há conta, nem
-servidor, nem sincronização, nem telemetria, nem envio automático de relatório
-de erro. A verificação da licença também é offline.
+No clipboard content leaves the computer. There is no account, no remote
+backend, no synchronisation, no analytics and no automatic crash upload. Licence
+verification is offline too.
 
-## Desinstalando
+## Uninstalling
 
-Não há entrada em "Adicionar ou remover programas", porque não há instalador.
+There is no entry in "Add or remove programs", because there is no installer.
 
-1. Se você ativou **Iniciar com o Windows**, desligue essa opção nas
-   configurações antes de remover o executável.
-2. Feche o clipHarbor pela bandeja.
-3. Apague a pasta onde você extraiu o `clipharbor.exe`.
-4. Para apagar também o histórico e as configurações, apague
-   `%LOCALAPPDATA%\clipHarbor`.
+1. If you enabled **Start with Windows**, turn that setting off before removing
+   the executable.
+2. Quit clipHarbor from the tray.
+3. Delete the folder where you extracted `clipharbor.exe`.
+4. To remove the history and settings as well, delete `%LOCALAPPDATA%\clipHarbor`.
