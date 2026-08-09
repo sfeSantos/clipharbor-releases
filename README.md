@@ -68,8 +68,18 @@ not run it.
 |---|---|
 | Open the history | `Ctrl`+`Shift`+`V` |
 | Open the snippets | `Ctrl`+`Shift`+`B` |
+| Paste one of the nine most recent entries, no window needed (Pro) | `Alt`+`1` … `Alt`+`9` |
 
-Both are also in the tray menu. With a Pro licence, both can be rebound.
+The first two are also in the tray menu, and with a Pro licence both can be
+rebound.
+
+`Alt`+`1`…`9` pastes straight into whatever application has focus: `Alt`+`2` is
+the entry you copied before the last one. It counts by recency alone, so pinning
+an entry does not move it to `Alt`+`1`. Nine global shortcuts are a lot to claim
+from the rest of the desktop — browsers use them for tab switching — so they are
+**off until you turn them on** in the settings. If another application already
+owns some of the nine, clipHarbor keeps the rest and tells you which ones it
+could not take.
 
 ### In the history
 
@@ -85,7 +95,6 @@ filter.
 | Pin / unpin | `Ctrl`+`P` |
 | Save as a snippet | `Ctrl`+`S` |
 | Delete the entry | `Delete` |
-| Paste one of the first nine entries (Pro) | `Alt`+`1` … `Alt`+`9` |
 | Open the snippets | `Ctrl`+`B` |
 | Close | `Esc` |
 
@@ -162,6 +171,7 @@ history without changing any setting.
 | Delete items after N days | Off | 1–3,650 days; Pro only |
 | Start with Windows | Off | |
 | Auto paste | On | Off means "copy to clipboard, don't paste" |
+| `Alt`+`1`…`9` quick paste | Off | Claims nine global shortcuts; Pro only |
 | Keep pinned entries when clearing | On | |
 | Clear history on exit | Off | |
 | Pause capture | Off | Also togglable from the tray |
@@ -190,7 +200,7 @@ keeps working forever.
 | Snippets | No | Unlimited, with nested folders |
 | History grouped and collapsible by day | No | Yes |
 | Global hotkeys | Fixed defaults | Rebindable |
-| `Alt`+`1`–`9` to paste one of the first nine entries | No | Yes |
+| `Alt`+`1`–`9` to paste one of the nine most recent entries from anywhere | No | Yes |
 | Age-based retention | No | Yes |
 | Interface language | English | Selectable, or follow the system |
 | Tray, themes, pause capture, ignore list, clear on exit, start with Windows | Yes | Yes |
