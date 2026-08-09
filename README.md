@@ -187,9 +187,9 @@ earnest.
 
 ## Free vs Pro
 
-clipHarbor is sold as a **perpetual licence**: one payment, no expiry, verified
-offline. The free tier is a complete clipboard history, not a countdown — it
-keeps working forever.
+clipHarbor **will be sold** as a perpetual licence: one payment, no expiry,                                                                                                                                                                                                                                                                                                                                                     
+verified offline. The free tier is a complete clipboard history, not a                                                                                                                                                                                                                                                                                                                                                          
+countdown it keeps working forever.  
 
 | | Free | Pro |
 |---|---|---|
