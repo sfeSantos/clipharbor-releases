@@ -1,9 +1,9 @@
-# clipHarbor — user guide
+# clipHarbor: the user guide
 
 Windows only remembers the last thing you copied. clipHarbor remembers the last
 few hundred, lets you search them, and pastes any one of them back into the
-application you were just using. It also keeps **snippets** — the texts you
-reach for again and again — under names you choose.
+application you were just using. It also keeps **snippets**, the texts you
+reach for again and again, under names you choose.
 
 Everything stays on your machine. No account, no server, no synchronisation.
 
@@ -39,12 +39,12 @@ expire, it does not nag, and it does not stop working. What it is, is small: it
 remembers your last five entries. That is enough to copy two things before
 pasting them, which is the thing Windows itself cannot do.
 
-Pro raises the ceiling and adds the features built on top of a long history —
+Pro raises the ceiling and adds the features built on top of a long history:
 snippets, the day-by-day menu, rebindable shortcuts.
 
 | | Free | Pro |
 |---|---|---|
-| History entries kept | 5 | Unlimited — 500 by default, adjustable from 10 to 100,000 |
+| History entries kept | 5 | Unlimited: 500 by default, adjustable from 10 to 100,000 |
 | Formats captured | Text and links | Text, links, HTML, RTF, images, file lists |
 | Pinned entries | 3 | Unlimited |
 | Search, paste, paste as plain text, copy without pasting | Yes | Yes |
@@ -63,7 +63,7 @@ snippets, the day-by-day menu, rebindable shortcuts.
 **perpetual licence**: one payment, no expiry, verified without a network call.
 
 Activation is offline. You paste the licence token into the field in the
-Settings window and confirm — nothing is sent anywhere.
+Settings window and confirm; nothing is sent anywhere.
 
 ### Two promises, if you do buy
 
@@ -83,7 +83,7 @@ add new ones until a licence is present again.
 There is no installer. clipHarbor is a single executable.
 
 1. Download the `.zip` from the [latest release](../../releases/latest).
-2. Extract it anywhere — `C:\Programs\clipHarbor`, for example.
+2. Extract it anywhere, `C:\Programs\clipHarbor` for example.
 3. Run `clipharbor.exe`.
 
 Nothing else is needed: no Visual C++ Redistributable, no runtime, no
@@ -91,8 +91,8 @@ dependency. On first launch clipHarbor creates its data folder, registers the
 global hotkeys and puts an icon in the tray.
 
 Extract it somewhere it can stay. Because there is no installer, the folder you
-choose *is* the installed location — if you run it from your Downloads folder
-and later empty that folder, you have uninstalled it by accident.
+choose *is* the installed location. Run it from your Downloads folder, empty
+that folder later, and you have uninstalled it by accident.
 
 ### The Windows warning
 
@@ -118,7 +118,7 @@ do not run it.
 ## Your first five minutes
 
 1. **Run `clipharbor.exe`.** An icon appears in the tray. There is no main
-   window — clipHarbor stays out of the way until you ask for it.
+   window; clipHarbor stays out of the way until you ask for it.
 2. **Copy two or three things**, from anywhere: a browser, a document, a
    terminal.
 3. **Press `Ctrl`+`Shift`+`V`.** The history opens with the search box already
@@ -126,7 +126,7 @@ do not run it.
 4. **Press `↓` to pick an entry and `Enter` to paste it.** The window closes,
    focus returns to the application you came from, and the entry is pasted
    there.
-5. **Set up the ignore list** before you use clipHarbor in earnest — see
+5. **Set up the ignore list** before you use clipHarbor in earnest. See
    [Keeping things out of the history](#keeping-things-out-of-the-history). It
    is the setting that stops a password manager's copies from ever being
    recorded, and it is worth two minutes now rather than a cleanup later.
@@ -154,9 +154,9 @@ to filter. Search looks at the text of an entry and at where it came from.
 
 With Pro, the left-hand column is a menu of groups:
 
-- **Pinned** — entries you marked to keep.
-- **Today**, **Yesterday** — their own groups.
-- **Older** — not one bucket but a list of days, each of which folds open and
+- **Pinned**: entries you marked to keep.
+- **Today**, **Yesterday**: groups of their own.
+- **Older**: not one bucket but a list of days, each of which folds open and
   closed on its own. A history spanning months is one menu entry until you ask
   for it.
 
@@ -192,7 +192,7 @@ font, colour and links a web page brings with it, without a round trip through a
 text editor.
 
 If you turn **Auto paste** off in the settings, none of the paste actions press
-`Ctrl`+`V` for you — the entry is placed on the clipboard and you paste it
+`Ctrl`+`V` for you; the entry is placed on the clipboard and you paste it
 yourself.
 
 ### Pinning, and removing things
@@ -209,7 +209,7 @@ entries survive it unless you turn that off in the settings.
 ### Pasting without opening the window
 
 With Pro you can turn on **`Alt`+`1`…`9` quick paste**, which pastes straight
-into whatever application has focus — no window, no search.
+into whatever application has focus, with no window and no search.
 
 They are **off until you turn them on**, because nine global shortcuts are a lot
 to claim from the rest of the desktop; browsers use the same chords for tab
@@ -227,7 +227,7 @@ everything already there down one place.
 | C | C | B | A | |
 | D | D | C | B | A |
 
-Nothing moves A itself — it falls back because newer entries arrive in front of
+Nothing moves A itself: it falls back because newer entries arrive in front of
 it. So a number is not a way to name an entry; it is how many copies ago you
 copied that one. `Alt`+`3` means "three copies back", and if you copy anything
 between deciding to press it and pressing it, the third entry is a different
@@ -235,7 +235,7 @@ one.
 
 Pasting does not disturb the order. An entry pasted with `Alt`+`3` is still at
 `Alt`+`3` afterwards, so copying a handful of things and then pasting them back
-in sequence works as you would expect. Copying does disturb it — including
+in sequence works as you would expect. Copying does disturb it, including
 copying something that is already in the history, which returns to the top
 rather than staying where it was.
 
@@ -254,23 +254,23 @@ signature, a bank account number, the support reply you send every week, a
 command you can never remember.
 
 The difference matters because **the history forgets**. It holds a limited
-number of entries — 500 by default — and quietly drops the oldest as you keep
+number of entries (500 by default) and quietly drops the oldest as you keep
 copying, and **Clear history** empties it. Snippets survive both: they stay
-until you delete them yourself, and each one has a name — so you find it by what
-it is, rather than by recognising a line of text you copied last Tuesday.
+until you delete them yourself, and each one has a name, so you find it by what
+it is rather than by recognising a line of text you copied last Tuesday.
 
 Snippets are a Pro feature.
 
 ### Making one
 
-- **From something you already copied** — in the history, click the **+** on the
+- **From something you already copied**: in the history, click the **+** on the
   entry, or select it and press `Ctrl`+`S`.
-- **From scratch** — open the snippets window and press `Ctrl`+`N`.
+- **From scratch**: open the snippets window and press `Ctrl`+`N`.
 
 ### Using them
 
 Press `Ctrl`+`Shift`+`B` at any time, type to search by name or content, and
-press `Enter` to paste. Folders — which can nest — keep them sorted once you
+press `Enter` to paste. Folders, which can nest, keep them sorted once you
 have more than a handful: one for work replies, one for addresses, and so on.
 
 | Action | Key |
@@ -289,7 +289,7 @@ have more than a handful: one for work replies, one for addresses, and so on.
 
 ## The tray icon
 
-**Clicking the icon opens the history** — the same as `Ctrl`+`Shift`+`V`.
+**Clicking the icon opens the history**, the same as `Ctrl`+`Shift`+`V`.
 Right-click it for the menu: open history, open snippets (Pro), pause or resume
 capture, clear the history, settings, about, and exit.
 
@@ -305,7 +305,7 @@ recorded. Remember to switch it back on.
 it closes as soon as it stops being the active window.
 
 Settings, Snippets and About stay put until you close them. Clicking away from
-one of them — including onto the history, to copy a value across — leaves it
+one of them (including onto the history, to copy a value across) leaves it
 where it is, and asking for it again from the tray brings it back to the front
 with whatever you had typed still in place.
 
@@ -344,13 +344,13 @@ unlock a feature.
 
 Three separate tools, for three different situations:
 
-- **Ignored applications** — a permanent rule. Anything copied from an
+- **Ignored applications**: a permanent rule. Anything copied from an
   executable on this list is never recorded at all. Put your password manager
   here (`KeePassXC.exe`, `1Password.exe`, and so on), one name per line. This is
   the one to set up first.
-- **Pause capture** — a temporary switch, from the tray, for the next few
+- **Pause capture**: a temporary switch, from the tray, for the next few
   minutes.
-- **Clear history on exit** — empties everything each time clipHarbor closes.
+- **Clear history on exit**: empties everything each time clipHarbor closes.
 
 clipHarbor also honours the standard Windows markers that applications use to
 say "do not record this", so some password managers and browser password fields
@@ -360,8 +360,8 @@ are excluded whether or not you list them.
 
 Choosing **Custom** as the theme turns on four colour fields: a surface, a text
 colour, an accent and a danger colour, each written as `#rrggbb`. Everything
-else — cards, hover states, borders, and the quieter levels of text below the
-title — is worked out from those four. That is what keeps a hand-picked palette
+else (cards, hover states, borders, and the quieter levels of text below the
+title) is worked out from those four. That is what keeps a hand-picked palette
 coherent, instead of asking you to fill in thirty-three slots and hope they
 agree.
 
@@ -389,7 +389,7 @@ Everything sits in one folder: `%LOCALAPPDATA%\clipHarbor`.
 - `license.txt`, once a licence has been activated.
 
 Clipboard contents are protected with **DPAPI**, which ties them to your Windows
-user account — another account on the same machine cannot read them.
+user account; another account on the same machine cannot read them.
 
 ## Privacy
 
@@ -405,7 +405,7 @@ verification is offline as well.
 Pro you can rebind the history and snippets hotkeys in the settings; the
 `Alt`+`1`…`9` shortcuts report which of the nine they could not take.
 
-**"Windows protected your PC".** Expected — the executable is not signed. **More
+**"Windows protected your PC".** Expected: the executable is not signed. **More
 info** → **Run anyway**, and see [Checking your download](#checking-your-download).
 
 **Nothing is being recorded.** Check whether capture is paused (the tray menu
@@ -418,7 +418,7 @@ list.
 **Everything is in English but Windows is not.** The interface language follows
 Windows only with a Pro licence; the free tier is English.
 
-**Running `clipharbor.exe` again does not start a second copy.** By design —
+**Running `clipharbor.exe` again does not start a second copy.** By design:
 clipHarbor is a single instance, and launching it a second time just opens the
 history of the one already running.
 
